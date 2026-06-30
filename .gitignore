@@ -1,0 +1,20 @@
+# Node / React
+node_modules/
+dist/
+
+# Gradle / Spring
+.gradle/
+build/
+
+# IntelliJ
+.idea/
+*.iml
+
+# H2 Database
+data/
+*.mv.db
+*.trace.db
+
+# OS
+.DS_Store
+Thumbs.db
